@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>كل سنة وانت طيب يا حبيبي</title>
+<meta name="claude:search" content="صفحة هدية رأس السنة بالأحمر والأسود. كلمة سر، ثم ظرف مختوم بالشمع يتفتح، ثم جواب حب بالعربي يظهر كلمة كلمة مع ورد متساقط وقلوب.">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--black:#070102;--wine:#3a0410;--red:#c1102f;--bright:#ff3352;--rose:#ffd9de}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:'Amiri',serif;color:var(--rose);overflow:hidden;background:radial-gradient(circle at 50% 40%,#5c0719 0,var(--wine) 30%,var(--black) 75%)}
+.screen{position:fixed;inset:0;display:flex;padding:calc(20px + env(safe-area-inset-top)) 18px calc(20px + env(safe-area-inset-bottom));overflow-y:auto;transition:opacity .8s,transform .8s,visibility .8s;z-index:2}
+.screen>*{margin:auto}
+.hidden{opacity:0;visibility:hidden;transform:scale(.94)}
+h1,.title{font-family:'Aref Ruqaa',serif;line-height:1.6}
+.gate{text-align:center;width:100%;max-width:320px}
+.big{font-size:74px;color:var(--red);text-shadow:0 0 30px var(--bright);animation:beat 1.4s infinite}
+@keyframes beat{0%,40%,100%{transform:scale(1)}20%{transform:scale(1.16)}}
+h1{font-size:1.7rem;margin:6px 0}
+input,.btn{width:100%;font:700 1.2rem 'Amiri',serif;border-radius:50px;padding:12px;margin-top:14px;text-align:center}
+input{background:#0009;border:1px solid var(--red);color:var(--rose);letter-spacing:8px}
+.btn{border:0;cursor:pointer;color:#fff;background:linear-gradient(135deg,var(--bright),#6d0519);box-shadow:0 8px 28px #c1102f88}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+#error{min-height:30px;margin-top:10px;color:var(--bright)}
+.shake{animation:shake .4s}
+@keyframes shake{25%{translate:9px}75%{translate:-9px}}
+.envwrap{text-align:center}
+.env{position:relative;display:block;width:min(320px,86vw);aspect-ratio:3/2;border:0;background:none;cursor:pointer;perspective:900px;animation:float 3.5s ease-in-out infinite;filter:drop-shadow(0 25px 30px #000)}
+@keyframes float{50%{translate:0 -12px}}
+.env i{position:absolute;inset:0}
+.back{background:#25020a;border-radius:8px}
+.paper{inset:12px 18px!important;background:var(--rose);border-radius:4px;transition:translate .9s .7s}
+.front{background:linear-gradient(#8d0b23,#4d0412);clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);border-radius:8px}
+.flap{bottom:40%!important;background:linear-gradient(#d0163a,#80081f);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s,z-index 0s .4s;z-index:2}
+.seal{position:absolute;top:60%;left:50%;translate:-50% -50%;width:64px;height:64px;border-radius:50%;z-index:3;display:grid;place-items:center;font-size:30px;color:#ffb3be;background:radial-gradient(circle at 35% 30%,#e0324f,#4a0010);box-shadow:0 0 0 4px #6d0519,0 5px 14px #000;transition:.4s}
+.open .flap{transform:rotateX(180deg);z-index:0}
+.open .paper{translate:0 -55%}
+.open .seal{opacity:0;scale:1.8}
+.hint{margin-top:34px;font-size:1.2rem}
+.card{position:relative;width:100%;max-width:420px;text-align:center;padding:38px 28px;background:linear-gradient(165deg,#2b030c,#0c0103 60%,#24020a);border:1px solid var(--red);border-radius:180px 180px 18px 18px;box-shadow:0 0 60px #c1102f55,0 30px 60px #000}
+.card::before{content:"";position:absolute;inset:9px;border:1px solid #c1102f66;border-radius:172px 172px 11px 11px;pointer-events:none}
+.card .big{font-size:48px}
+.title{font-size:2rem;color:var(--bright);margin:8px 0 14px}
+hr{border:0;height:1px;margin:0 20px 18px;background:linear-gradient(90deg,transparent,var(--red),transparent)}
+#msg{font-size:1.35rem;line-height:2.1}
+#msg span,#sign{opacity:0;animation:show .7s forwards}
+@keyframes show{to{opacity:1}}
+#sign{font:700 1.6rem 'Aref Ruqaa',serif;color:var(--bright);white-space:pre-wrap;margin-top:20px}
+.petal{position:fixed;top:-30px;border-radius:70% 0 70% 0;background:linear-gradient(135deg,var(--bright),#56030f);animation:fall linear infinite;pointer-events:none;z-index:1}
+@keyframes fall{to{transform:translate(60px,110vh) rotate(540deg)}}
+.heart{position:fixed;bottom:-40px;z-index:3;pointer-events:none;color:var(--bright);animation:up 3s ease-out forwards}
+@keyframes up{to{transform:translateY(-105vh) rotate(25deg);opacity:0}}
+@media (prefers-reduced-motion:reduce){.petal,.heart{display:none}.big,.env{animation:none}}
+.card::after{content:"";position:absolute;inset:-9px;border:14px dotted var(--red);border-radius:189px 189px 26px 26px;pointer-events:none;z-index:-1}
+.card{isolation:isolate;z-index:0}
+.env::before{content:"";position:absolute;inset:-9px;border:14px dotted var(--bright);border-radius:16px;z-index:-1}
+.hint{min-height:64px}
+body{background:radial-gradient(circle at 50% 35%,#35040f,#070102 70%)}
+.card{border-color:#c1102f88;box-shadow:0 30px 70px #000;padding:46px 32px}
+.card::before{border-color:#ffd9de22}
+.card::after{inset:-5px;border:7px dotted #8d0b23}
+.env::before{inset:-5px;border:7px dotted #8d0b23}
+.big{font-size:44px;text-shadow:none;animation:none}
+.card .big{font-size:28px}
+.title{font-size:1.8rem;color:var(--rose)}
+#msg{font-size:1.25rem;line-height:2.3}
+#sign{color:var(--red);font-size:1.4rem}
+.btn{background:var(--red);box-shadow:none}
+.heart{opacity:.7}
+</style>
+</head>
+<body>
+
+<section class="screen" id="gate">
+  <div class="gate">
+    <div class="big">♥</div>
+    <h1>محتاج كلمة السر عشان تفتح المفاجأة</h1>
+    <input type="password" id="pass" inputmode="numeric" placeholder="••••" aria-label="كلمة السر" autocomplete="off">
+    <button class="btn" id="go">افتح</button>
+    <div id="error" role="alert"></div>
+  </div>
+</section>
+
+<section class="screen hidden" id="envScreen">
+  <div class="envwrap">
+    <button class="env" id="env" aria-label="افتح الظرف"><i class="back"></i><i class="paper"></i><i class="front"></i><i class="flap"></i><span class="seal">♥</span></button>
+    <p class="hint" id="hint" aria-live="polite">اضغط على الختم عشان تفتح</p>
+  </div>
+</section>
+
+<section class="screen hidden" id="cardScreen">
+  <div class="card">
+    <div class="title">كل سنة وانت طيب يا حبيبي</div>
+    <hr>
+    <p id="msg"></p>
+    <p id="sign">بحبك       من سوسووو</p>
+  </div>
+</section>
+
+<script>
+const PASSWORD = "2027";
+const MESSAGE = "سنه جديده بتبدا واحنا مع بعض بعد خناقات وزعيق وبلوكات طبعا مني انت غلبان وجميل بس عايزه اقولك رغم كل ده حقيقي حبيتك وبحبك وهفضل احبك يحياتي وربنا يخليك ليا ويخليها سنه حلوه عليك ومليانه حاجات حلوه زيك وزي وشك الصغنن ده";
+const $ = id => document.getElementById(id);
+const rand = (a, b) => a + Math.random() * (b - a);
+
+function spawn(cls, text) {
+  const el = document.createElement('span');
+  el.className = cls;
+  el.textContent = text || '';
+  el.style.left = rand(0, 96) + 'vw';
+  document.body.appendChild(el);
+  return el;
+}
+for (let i = 0; i < 7; i++) {
+  const p = spawn('petal');
+  p.style.width = p.style.height = rand(8, 18) + 'px';
+  p.style.animationDuration = rand(7, 15) + 's';
+  p.style.animationDelay = -rand(0, 15) + 's';
+  p.style.opacity = rand(.2, .45);
+}
+function hearts(n) {
+  for (let i = 0; i < n; i++) {
+    const h = spawn('heart', '♥');
+    h.style.fontSize = rand(14, 22) + 'px';
+    h.style.animationDelay = rand(0, 1) + 's';
+    setTimeout(() => h.remove(), 4200);
+  }
+}
+function check() {
+  if ($('pass').value.trim() === PASSWORD) {
+    $('gate').classList.add('hidden');
+    $('envScreen').classList.remove('hidden');
+  } else {
+    $('error').textContent = 'كلمة السر مش صح، جرب تاني';
+    $('pass').value = '';
+    const g = document.querySelector('.gate');
+    g.classList.remove('shake'); void g.offsetWidth; g.classList.add('shake');
+  }
+}
+$('go').onclick = check;
+$('pass').onkeydown = e => { if (e.key === 'Enter') check(); };
+
+const TRICKS = [
+  ['هو انت فاكرها سهلة كده؟', 20, 25],
+  ['مهي مش بالعضلات برضو', 80, 75],
+  ['قربت.. لأ برضه', 80, 22],
+  ['قول "بحبك يا سوسو" ودوس تاني', 18, 78],
+  ['خلاص صعبت عليا.. دوس ٣ مرات', 50, 60],
+  ['كمان مرتين', 50, 60],
+  ['آخر مرة', 50, 60]
+];
+let tries = 0;
+$('env').onclick = () => {
+  const seal = document.querySelector('.seal');
+  if (tries < TRICKS.length) {
+    const [text, x, y] = TRICKS[tries++];
+    $('hint').textContent = text;
+    seal.style.left = x + '%';
+    seal.style.top = y + '%';
+    return;
+  }
+  $('hint').textContent = 'اتفضل يا سيدي';
+  $('env').onclick = null;
+  $('env').classList.add('open');
+  hearts(6);
+  setTimeout(() => {
+    $('envScreen').classList.add('hidden');
+    const words = MESSAGE.split(' ');
+    words.forEach((w, i) => {
+      const s = document.createElement('span');
+      s.textContent = w;
+      s.style.animationDelay = (.8 + i * .18) + 's';
+      $('msg').append(s, ' ');
+    });
+    const end = .8 + words.length * .18;
+    $('sign').style.animationDelay = end + 's';
+    $('cardScreen').classList.remove('hidden');
+    setTimeout(() => hearts(8), end * 1000);
+  }, 1900);
+};
+document.addEventListener('pointerdown', e => {
+  for (let i = 0; i < 7; i++) {
+    const h = document.createElement('span');
+    h.textContent = '♥';
+    h.style.cssText = `position:fixed;left:${e.clientX}px;top:${e.clientY}px;z-index:9;pointer-events:none;color:var(--bright);font-size:${rand(16, 32)}px`;
+    document.body.appendChild(h);
+    h.animate([
+      { transform: 'translate(-50%,-50%) scale(.3)', opacity: 1 },
+      { transform: `translate(${rand(-90, 90)}px,${rand(-150, -40)}px) scale(1.2)`, opacity: 0 }
+    ], { duration: rand(800, 1400), easing: 'ease-out', fill: 'forwards' });
+    setTimeout(() => h.remove(), 1500);
+  }
+});
+</script>
+</body>
+</html>
